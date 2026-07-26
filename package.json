@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/sliding-window-rate-limit",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "An exact keyed sliding-window rate limiter.",
   "keywords": [
     "javascript",
